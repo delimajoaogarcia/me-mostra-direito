@@ -3,235 +3,30 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Me Mostra Direito: Governo, Legislativo e Direito sem juridiquês. Vídeos sobre processo legislativo, orçamento público e as leis que mexem no seu bolso.">
-<meta property="og:title" content="Me Mostra Direito">
-<meta property="og:description" content="Governo, Legislativo e Direito sem juridiquês.">
-<meta property="og:locale" content="pt_BR">
-<link rel="icon" href="favicon.svg" type="image/svg+xml">
-<meta property="og:image" content="https://memostradireito.com.br/compartilhar.png">
+<title>Me Mostra Direito · Sub judice</title>
+<meta name="description" content="Canal removido arbitrariamente, aguardando decisão final de recurso.">
+<meta property="og:title" content="Me Mostra Direito · Sub judice">
+<meta property="og:description" content="Canal removido arbitrariamente, aguardando decisão final de recurso.">
+<meta property="og:image" content="https://memostradireito.com.br/banner.png">
 <meta property="og:url" content="https://memostradireito.com.br/">
+<meta property="og:locale" content="pt_BR">
 <meta name="twitter:card" content="summary_large_image">
-<title>Me Mostra Direito · Governo, Legislativo e Direito</title>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@500;700;800;900&family=Caladea&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <style>
-/* VOICE work: site público de um canal educativo, sóbrio e confiável
-   IDEA (canal Me Mostra Direito) a miniatura e o rodapé dos vídeos do canal, transformados em página: título pesado com a palavra-chave em bloco preto
-   PICTURE o emblema das três fachadas refletidas no espelho d'água, grande, no primeiro quadro
-   COLOUR creme #f3efe4, tinta #111, cinzas; vermelho só para vedações; noite: quase preto com letra creme
-   TYPE Inter 900/800 para títulos, Inter 500 no texto, Caladea para citações de lei
-   LAYOUT laptop: título e chamada à esquerda, emblema à direita; celular: título, emblema, botões */
-:root{color-scheme:light dark;--bg:light-dark(#f3efe4,#121211);--ink:light-dark(#111111,#f3efe4);--mut:light-dark(#4a4a48,#bdbab2);--line:light-dark(#111111,#f3efe4);--soft:light-dark(#e8e2d3,#1d1d1b);--card:light-dark(#fbf9f3,#191918);--blk:light-dark(#111111,#f3efe4);--blkt:light-dark(#f3efe4,#111111);--red:#c62828}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
-*{box-sizing:border-box;min-width:0}
-body{margin:0;background:var(--bg);color:var(--ink);font:500 16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
-a{color:inherit}
-.band{padding-block:clamp(28px,4.5vw,72px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
-.wrap{max-width:1240px;margin:0 auto}
-.k{background:var(--blk);color:var(--blkt);padding:0 .14em;box-decoration-break:clone;-webkit-box-decoration-break:clone}
-h1,h2,h3{font-weight:900;letter-spacing:-.025em;line-height:1.05;margin:0}
-h2{font-size:clamp(30px,4.4vw,48px);margin-bottom:.5em}
-p{margin:0 0 1em}
-.lead{font-size:clamp(17px,1.6vw,20px);color:var(--mut);max-width:58ch}
-header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:3px solid var(--line);padding-block:12px}
-body::before{content:"";position:fixed;inset:0 0 auto 0;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:6}
-.bar{display:flex;align-items:center;gap:16px;flex-wrap:wrap;justify-content:space-between}
-.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:900;line-height:.95;font-size:19px;letter-spacing:-.02em}
-.logo svg{width:46px;height:46px;flex:none}
-.logo small{display:block}
-nav{display:flex;gap:4px 18px;flex-wrap:wrap;font-weight:800;font-size:15px}
-nav a{text-decoration:none;padding:6px 0;border-bottom:3px solid transparent}
-nav a:hover,nav a:focus-visible{border-color:var(--line)}
-.hero{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:center}
-.hero h1{font-size:clamp(40px,6.4vw,84px)}
-.hero .sub{font-weight:800;font-size:clamp(15px,1.4vw,18px);letter-spacing:.01em;margin:22px 0 10px}
-.emb{width:100%;max-width:520px;justify-self:center;aspect-ratio:1}
-.btns{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
-.btn{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;font-weight:900;font-size:16px;text-decoration:none;border:3px solid var(--line)}
-.btn.p{background:var(--blk);color:var(--blkt)}
-.btn:hover{transform:translate(-2px,-2px);box-shadow:4px 4px 0 var(--line)}
-.alt{background:var(--soft)}
-.feat{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:clamp(20px,3vw,48px);align-items:center}
-.thumb{aspect-ratio:16/9;background:#f3efe4;color:#111;border:3px solid #111;position:relative;padding:5% 6%;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:4%;align-items:center;text-decoration:none}
-.thumb b{font-weight:900;font-size:clamp(22px,3.3vw,44px);line-height:1.02;letter-spacing:-.03em}
-.thumb .k{background:#111;color:#f3efe4}
-.thumb ol{list-style:none;margin:0;padding:0;display:grid;gap:8%}
-.thumb li{border:3px solid #111;text-align:center;font-weight:900;font-size:clamp(16px,2.2vw,30px);padding:4% 0;background:#fff}
-.thumb li:last-child{background:#111;color:#f3efe4}
-.thumb .play{position:absolute;left:6%;bottom:7%;width:clamp(40px,5vw,64px);aspect-ratio:1;border-radius:50%;background:#111;display:grid;place-items:center}
-.thumb .play::after{content:"";border-left:16px solid #f3efe4;border-block:10px solid transparent;margin-left:4px}
-.meta{font-weight:800;color:var(--mut);margin-bottom:8px}
-.feat h3{font-size:clamp(26px,3vw,38px);margin-bottom:14px}
-.tags{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px;padding:0;list-style:none}
-.tags li{border:2px solid var(--line);padding:2px 10px;font-weight:800;font-size:14px}
-.rail{overflow-x:auto;padding-bottom:12px;scroll-snap-type:x mandatory}
-.shorts{display:grid;grid-auto-flow:column;grid-auto-columns:clamp(150px,17vw,200px);gap:16px}
-.sh{scroll-snap-align:start;aspect-ratio:9/16;background:#f3efe4;color:#111;border:3px solid #111;padding:14px 12px;display:flex;flex-direction:column;justify-content:space-between;text-decoration:none}
-.sh b{font-weight:900;font-size:clamp(19px,1.9vw,23px);line-height:1.05;letter-spacing:-.02em}
-.sh .k{background:#111;color:#f3efe4}
-.sh .q{font-weight:900;font-size:clamp(70px,8vw,110px);line-height:1;color:#c9c3b4;align-self:center}
-.sh .n{font-weight:900;font-size:14px;display:flex;align-items:center;gap:6px}
-.sh .n svg{width:28px;height:28px}
-.sh:hover{box-shadow:5px 5px 0 var(--line)}
-.pls{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
-.pl{background:var(--card);border:3px solid var(--line);padding:22px;display:flex;flex-direction:column;gap:10px}
-.pl .st{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-bottom:6px}
-.pl .st i{display:block;height:46px;border:2px solid var(--line)}
-.pl .st i:nth-child(2){background:var(--blk)}
-.pl h3{font-size:23px}
-.pl p{color:var(--mut);margin:0}
-.pl .c{font-weight:900;margin-top:auto}
-.libg{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.6fr);gap:clamp(20px,4vw,56px)}
-.quote{font-family:Caladea,Georgia,serif;font-size:clamp(20px,2vw,25px);line-height:1.35;border-left:6px solid var(--line);padding-left:18px;margin:18px 0}
-.scroll{overflow-x:auto}
-table{width:100%;border-collapse:collapse;font-size:15px}
-th{text-align:left;font-weight:900;border-bottom:3px solid var(--line);padding:8px 10px}
-td{border-bottom:1px solid color-mix(in srgb,var(--ink) 25%,transparent);padding:9px 10px;vertical-align:top}
-td:first-child{font-weight:800;white-space:nowrap}
-.about{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.about h3{font-size:22px;margin-bottom:8px}
-.about div{border-top:3px solid var(--line);padding-top:14px}
-.ct{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(20px,4vw,56px);align-items:start}
-form{display:grid;gap:14px}
-label{font-weight:800;display:grid;gap:6px}
-input,textarea,select{font:500 16px Inter,sans-serif;padding:12px;border:2px solid var(--line);background:var(--card);color:var(--ink)}
-textarea{min-height:120px;resize:vertical}
-.ok{font-weight:800;border:2px solid var(--line);padding:10px 14px}
-footer{background:var(--blk);color:var(--blkt)}
-footer .bar{align-items:flex-start}
-footer p{margin:0;max-width:60ch}
-.note{font-size:14px;color:var(--mut);margin-top:14px}
-footer .note{color:inherit;opacity:.75}
-@media(max-width:900px){.pls,.about{grid-template-columns:minmax(0,1fr)}.libg{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:720px){header nav{width:100%}.thumb{grid-template-columns:minmax(0,1fr)}.thumb ol{grid-template-columns:repeat(3,1fr);gap:8px}.hero,.feat,.ct{grid-template-columns:minmax(0,1fr)}.emb{max-width:340px;order:0}.hero .txt{order:-1}nav{font-size:14px;gap:2px 14px}}
-@media(max-width:600px){table{font-size:13px}th,td{padding:6px 4px}td:first-child{white-space:normal}}
-@media(prefers-reduced-motion:reduce){.btn:hover{transform:none}}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;background:#0e1a2b;color:#f3efe4}
+body{min-height:100svh;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(20px,4vw,40px);padding:24px max(16px,env(safe-area-inset-left,0px));font-family:Inter,system-ui,-apple-system,"Segoe UI",Arial,sans-serif}
+.banner{position:relative;width:min(100%,1100px);aspect-ratio:1178/576;container-type:inline-size}
+.banner img{display:block;width:100%;height:auto}
+.carimbo{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%) rotate(-12deg);color:#d32f2f;border:1.1cqw double #d32f2f;border-radius:10px;padding:.08em .35em;font-weight:900;font-size:13cqw;letter-spacing:.06em;line-height:1;white-space:nowrap;background:rgba(14,26,43,.12);mix-blend-mode:normal;opacity:.92;text-shadow:0 0 1px #d32f2f}
+p{margin:0;max-width:40ch;text-align:center;font-size:clamp(18px,2.2vw,26px);line-height:1.4;font-weight:600}
 </style>
 </head>
 <body>
-
-
-<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="emb" viewBox="0 0 400 400"><defs><clipPath id="embc"><circle cx="200" cy="200" r="184"></circle></clipPath></defs><circle cx="200" cy="200" r="184" fill="#f3efe4"></circle><g clip-path="url(#embc)"><g id="emb-f" class="fac"><g data-a="fade" data-in="0" data-dur="0.6"><g transform="translate(112 94.61538461538461) scale(0.7692307692307693)"><rect x="92" y="0" width="20" height="134" fill="#1a1a1a"></rect><rect x="106" y="0" width="6" height="134" fill="#4d4d4d" opacity="0.55"></rect><rect x="92" y="8" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="15" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="22" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="29" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="36" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="43" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="50" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="57" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="64" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="71" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="78" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="85" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="92" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="99" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="106" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="113" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="120" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="92" y="127" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="0" width="20" height="134" fill="#1a1a1a"></rect><rect x="132" y="0" width="6" height="134" fill="#4d4d4d" opacity="0.55"></rect><rect x="118" y="8" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="15" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="22" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="29" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="36" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="43" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="50" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="57" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="64" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="71" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="78" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="85" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="92" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="99" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="106" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="113" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="120" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="118" y="127" width="20" height="0.9" fill="#7a7a7a" opacity="0.5"></rect><rect x="112" y="52" width="6" height="22" fill="#4d4d4d"></rect><rect x="112" y="58" width="6" height="1.6" fill="#a3a097"></rect><rect x="112" y="66" width="6" height="1.6" fill="#a3a097"></rect><rect x="150" y="18" width="2.2" height="116" fill="#3a3a3a"></rect><path d="M152 20 Q166 15 180 24 Q168 31 152 36 Z" fill="#111111"></path><path d="M10 134 A32 23 0 0 1 74 134 Z" fill="#1a1a1a"></path><path d="M42 111 A32 23 0 0 1 74 134 L42 134 Z" fill="#4d4d4d" opacity="0.35"></path><path d="M162 104 L252 104 C248 122 224 134 207 134 C190 134 166 122 162 104 Z" fill="#1a1a1a"></path><path d="M207 134 C224 134 248 122 252 104 L238 104 C234 120 220 132 207 134 Z" fill="#4d4d4d" opacity="0.45"></path><ellipse cx="207" cy="104" rx="45" ry="2.6" fill="#ffffff"></ellipse><rect x="0" y="134" width="260" height="6" fill="#1a1a1a"></rect><rect x="10" y="140" width="240" height="24" fill="#d3d0c6"></rect><rect x="22" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="34" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="46" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="58" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="70" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="82" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="94" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="106" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="118" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="130" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="142" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="154" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="166" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="178" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="190" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="202" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="214" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="226" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="238" y="140" width="1.1" height="24" fill="#a3a097"></rect><rect x="0" y="164" width="260" height="8" fill="#1a1a1a" opacity="0.85"></rect><path d="M100 137 L114 137 L124 176 L92 176 Z" fill="#1a1a1a"></path><path d="M114 137 L117 137 L128 176 L124 176 Z" fill="#4d4d4d"></path></g></g><g data-a="fade" data-in="0" data-dur="0.6"><g transform="translate(-34 175.6969696969697) scale(0.48484848484848486)"><rect x="60" y="0" width="270" height="6" fill="#1a1a1a"></rect><rect x="60" y="6" width="270" height="2" fill="#4d4d4d"></rect><rect x="74" y="8" width="244" height="62" fill="#d3d0c6"></rect><rect x="89" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="104" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="119" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="134" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="149" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="164" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="179" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="194" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="209" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="224" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="239" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="254" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="269" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="284" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="299" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="314" y="8" width="1.1" height="62" fill="#a3a097"></rect><rect x="74" y="29" width="244" height="1.1" fill="#a3a097"></rect><rect x="74" y="49" width="244" height="1.1" fill="#a3a097"></rect><rect x="82" y="76" width="228" height="36" fill="#dcd8cd"></rect><rect x="96" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="126" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="156" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="186" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="216" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="246" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="276" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="306" y="76" width="3" height="36" fill="#9a978e"></rect><rect x="66" y="70" width="258" height="6" fill="#1a1a1a"></rect><path d="M113.5 6 L118 6 L118 74 Q117 98 116 112 L114 112 Q108 86 84 72 Q113 66 113.5 36 Z" fill="#1a1a1a"></path><path d="M165.5 6 L170 6 L170 74 Q169 98 168 112 L166 112 Q160 86 136 72 Q165 66 165.5 36 Z" fill="#1a1a1a"></path><path d="M217.5 6 L222 6 L222 74 Q221 98 220 112 L218 112 Q212 86 188 72 Q217 66 217.5 36 Z" fill="#1a1a1a"></path><path d="M269.5 6 L274 6 L274 74 Q273 98 272 112 L270 112 Q264 86 240 72 Q269 66 269.5 36 Z" fill="#1a1a1a"></path><path d="M323.5 6 L328 6 L328 74 Q327 98 326 112 L324 112 Q318 86 294 72 Q323 66 323.5 36 Z" fill="#1a1a1a"></path></g></g><g data-a="fade" data-in="0" data-dur="0.6"><g transform="translate(298 168.27692307692308) scale(0.5230769230769231)"><rect x="54" y="8" width="152" height="78" fill="#d3d0c6"></rect><rect x="66.6" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="79.19999999999999" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="91.79999999999998" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="104.39999999999998" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="116.99999999999997" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="129.59999999999997" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="142.19999999999996" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="154.79999999999995" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="167.39999999999995" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="179.99999999999994" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="192.59999999999994" y="8" width="1.1" height="78" fill="#a3a097"></rect><rect x="54" y="34" width="152" height="1.1" fill="#a3a097"></rect><rect x="54" y="60" width="152" height="1.1" fill="#a3a097"></rect><rect x="54" y="8" width="5" height="78" fill="#e4e0d5"></rect><rect x="91" y="8" width="5" height="78" fill="#e4e0d5"></rect><rect x="128" y="8" width="5" height="78" fill="#e4e0d5"></rect><rect x="165" y="8" width="5" height="78" fill="#e4e0d5"></rect><rect x="201" y="8" width="5" height="78" fill="#e4e0d5"></rect><rect x="0" y="0" width="260" height="6" fill="#1a1a1a"></rect><rect x="6" y="6" width="248" height="3" fill="#4d4d4d"></rect><rect x="14" y="86" width="232" height="5" fill="#1a1a1a"></rect><rect x="20" y="91" width="220" height="9" fill="#e4e0d5" opacity="0.8"></rect><path d="M236 6 L231 6 L231 58 Q229 82 206 86 L206 91 Q237 92 236 60 Z" fill="#4d4d4d"></path><path d="M246 6 L241 6 L241 58 Q239 82 216 86 L216 91 Q247 92 246 60 Z" fill="#4d4d4d"></path><path d="M4 6 L9 6 L9 58 Q11 82 48 86 L48 91 Q3 92 4 60 Z" fill="#1a1a1a"></path><path d="M256 6 L251 6 L251 58 Q249 82 212 86 L212 91 Q257 92 256 60 Z" fill="#1a1a1a"></path><rect x="106" y="111" width="48" height="7" fill="#6e6e6e"></rect><path d="M113 111 L115 90 L145 90 L147 111 Z" fill="#8a8984"></path><path d="M113 90 Q130 85 147 90 L145 93 L115 93 Z" fill="#6e6e6e"></path><path d="M121 88 L122.5 68 Q130 64 137.5 68 L139 88 Z" fill="#8a8984"></path><path d="M122.5 69 L118 87 L121 88 L125 72 Z" fill="#8a8984"></path><path d="M137.5 69 L142 87 L139 88 L135 72 Z" fill="#8a8984"></path><rect x="127.8" y="60" width="4.4" height="6" fill="#8a8984"></rect><ellipse cx="130" cy="55" rx="5.2" ry="6.3" fill="#8a8984"></ellipse><rect x="124.4" y="52.5" width="11.2" height="2.6" fill="#3a3a3a"></rect><rect x="109" y="87" width="42" height="3" rx="1.5" fill="#111111"></rect><rect x="106" y="85" width="4" height="7" rx="1" fill="#111111"></rect></g></g></g><g transform="translate(0 468) scale(1 -1)" opacity=".16"><use href="#emb-f"></use></g><rect x="0" y="229" width="400" height="7" fill="#111111"></rect><rect x="80" y="260" width="240" height="4" rx="2" fill="#f3efe4" opacity=".9"></rect><rect x="130" y="282" width="140" height="4" rx="2" fill="#f3efe4" opacity=".9"></rect><rect x="175" y="304" width="50" height="4" rx="2" fill="#f3efe4" opacity=".9"></rect></g><circle cx="200" cy="200" r="184" fill="none" stroke="#111111" stroke-width="12"></circle></symbol></svg>
-
-<header class="band" style="padding-block:12px">
- <div class="wrap bar">
-  <a class="logo" href="#inicio"><svg><use href="#emb"/></svg><span>ME MOSTRA<br><span class="k">DIREITO</span></span></a>
-  <nav aria-label="Seções"><a href="#videos">Vídeos</a><a href="#shorts">Shorts</a><a href="#playlists">Playlists</a><a href="#biblioteca">Biblioteca</a><a href="#sobre">Sobre</a><a href="#contato">Contato</a></nav>
- </div>
-</header>
-
-<main id="inicio">
-<section class="band">
- <div class="wrap hero">
-  <div class="txt">
-   <h1>Quem decide as regras que mexem no seu <span class="k">bolso?</span></h1>
-   <p class="sub">GOVERNO, LEGISLATIVO E DIREITO</p>
-   <p class="lead">Como nasce uma lei, quem decide para onde vai o dinheiro público e o que uma medida provisória pode ou não fazer. Tudo explicado passo a passo, com animações, sem juridiquês e com a fonte na tela.</p>
-   <div class="btns"><a class="btn p" href="#videos">Assistir aos vídeos</a><a class="btn" href="https://www.youtube.com/@MeMostraDireito?sub_confirmation=1">Inscrever-se no YouTube</a></div>
-  </div>
-  <svg class="emb" role="img" aria-label="Emblema do canal: Planalto, Congresso e STF refletidos no espelho d'água"><use href="#emb"/></svg>
- </div>
-</section>
-
-<section class="band alt" id="videos">
- <div class="wrap">
-  <h2>Vídeo mais <span class="k">recente</span></h2>
-  <div class="feat">
-   <a class="thumb" href="https://www.youtube.com/@MeMostraDireito/videos" aria-label="Assistir: PPA, LDO e LOA">
-    <b>Por que o orçamento não é <span class="k">uma lei só?</span></b>
-    <ol><li>PPA</li><li>LDO</li><li>LOA</li></ol>
-   </a>
-   <div>
-    <p class="meta">Vídeo longo · 23 de novembro de 2026</p>
-    <h3>PPA, LDO e LOA: entenda o orçamento público de uma vez</h3>
-    <p>As três leis que decidem cada real do dinheiro público: o plano de quatro anos, as regras do ano e o orçamento em si. Quem propõe, quem vota e o que acontece quando falta dinheiro.</p>
-    <ul class="tags"><li>Constituição, artigos 165 a 169</li><li>Lei 4.320/1964</li><li>LRF</li></ul>
-    <a class="btn p" href="https://www.youtube.com/@MeMostraDireito/videos">Assistir no YouTube</a>
-   </div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="shorts">
- <div class="wrap">
-  <h2>Shorts: <span class="k">um minuto</span>, uma resposta</h2>
-  <p class="lead">Perguntas fechadas, com começo, meio e fim. Bons para mandar no grupo.</p>
-  <div class="rail"><div class="shorts" id="shortlist"></div></div>
- </div>
-</section>
-
-<section class="band alt" id="playlists">
- <div class="wrap">
-  <h2>Playlists por <span class="k">tema</span></h2>
-  <div class="pls" id="pls"></div>
- </div>
-</section>
-
-<section class="band" id="biblioteca">
- <div class="wrap libg">
-  <div>
-   <h2>Biblioteca de <span class="k">leis</span></h2>
-   <p class="lead">As normas que usamos nos roteiros, com o texto em vigor. Cada vídeo cita o artigo exato na tela e na descrição. Clique na norma para abrir o texto oficial, no site do Planalto ou da Câmara.</p>
-   <p class="quote">“A lei orçamentária anual não conterá dispositivo estranho à previsão da receita e à fixação da despesa.”<br><span style="font-size:.7em;font-family:Inter;font-weight:800">Constituição Federal, artigo 165, parágrafo 8º</span></p>
-  </div>
-  <div class="scroll"><table><thead><tr><th>Norma (texto oficial)</th><th>Assunto</th></tr></thead><tbody id="leis"></tbody></table></div>
- </div>
-</section>
-
-<section class="band alt" id="sobre">
- <div class="wrap">
-  <h2>Sobre o <span class="k">canal</span></h2>
-  <div class="about">
-   <div><h3>O que é</h3><p>Um canal de Direito Constitucional para quem não é do Direito. O foco é o processo legislativo e o orçamento público: como as regras são feitas e quem paga a conta.</p></div>
-   <div><h3>Como fazemos</h3><p>Roteiro com base na Constituição, nos regimentos, nas leis e em casos reais do noticiário, sempre com veículo e data. Texto lido e gravado por João, sem voz sintética.</p></div>
-   <div><h3>Linha editorial</h3><p>Conteúdo educativo e apartidário. Mostramos os argumentos dos dois lados e deixamos a conclusão com você. Não substitui orientação jurídica.</p></div>
-  </div>
- </div>
-</section>
-
-<section class="band" id="contato">
- <div class="wrap ct">
-  <div>
-   <h2>Fale com o <span class="k">canal</span></h2>
-   <p class="lead">Sugestão de tema, correção de alguma informação ou proposta de parceria. Respondemos por e-mail.</p>
-   <p style="font-weight:800">Se preferir, deixe sua sugestão nos comentários do <a href="https://www.youtube.com/@MeMostraDireito">canal no YouTube</a>.</p>
-  </div>
-  <form id="f" action="https://formspree.io/f/xwlojlbz" method="POST">
-   <label for="nome">Nome<input id="nome" name="nome" required></label>
-   <label for="mail">E-mail<input id="mail" name="email" type="email" required></label>
-   <label for="ass">Assunto<select id="ass" name="assunto"><option>Sugestão de tema</option><option>Correção</option><option>Parceria</option></select></label>
-   <label for="msg">Mensagem<textarea id="msg" name="mensagem" required></textarea></label>
-   <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
-   <button class="btn p" type="submit" id="env" style="cursor:pointer;justify-self:start">Enviar mensagem</button>
-   <p class="ok" id="ok" role="status" hidden></p>
-  </form>
- </div>
-</section>
+<main class="banner" role="img" aria-label="Banner do canal Me Mostra Direito com o carimbo SUB JUDICE">
+ <img src="banner.png" alt="">
+ <div class="carimbo" aria-hidden="true">SUB JUDICE</div>
 </main>
-
-<footer class="band">
- <div class="wrap bar">
-  <a class="logo" href="#inicio"><svg><use href="#emb"/></svg><span>ME MOSTRA<br><span class="k">DIREITO</span></span></a>
-  <p>Me Mostra Direito · conteúdo educativo e apartidário. Não substitui orientação jurídica.<br>memostradireito.com.br</p>
- </div>
-</footer>
-
-<script>
-{
-const shorts=[["Por que o orçamento não é","uma lei só?"],["Por que o PPA atravessa","dois governos?"],["Sem LDO, o Congresso fica","sem recesso?"],["O governo pode pegar","empréstimo?"],["Quem pode mexer no","orçamento?"],["O governo é obrigado a","pagar as emendas?"],["O que é crédito adicional","no orçamento?"],["Desrespeitar o orçamento","dá cadeia?"],["Como fiscalizar o","dinheiro público?"]];
-document.getElementById('shortlist').innerHTML=shorts.map((s,i)=>`<a class="sh" href="https://www.youtube.com/@MeMostraDireito/shorts"><b>${s[0]} <span class="k">${s[1]}</span></b><span class="q" aria-hidden="true">?</span><span class="n"><svg><use href="#emb"/></svg>${i+1}/9</span></a>`).join('');
-const pls=[["Entenda o Orçamento Público","PPA, LDO e LOA: quem planeja, quem vota e quem fiscaliza o dinheiro público.","1 vídeo · 9 shorts"],["Ajuste Fiscal e Dívida Pública","Arcabouço fiscal, juros, congelamentos e o que muda nas contas do governo.","Em breve"],["Direito Constitucional e Poder Legislativo","Espécies de leis, medidas provisórias e o caminho de um projeto no Congresso.","Em breve"]];
-document.getElementById('pls').innerHTML=pls.map(p=>`<article class="pl"><div class="st"><i></i><i></i><i></i></div><h3>${p[0]}</h3><p>${p[1]}</p><span class="c">${p[2]}</span></article>`).join('');
-const leis=[["Constituição Federal", "A lei maior: Poderes, processo legislativo e orçamento", "https://www.planalto.gov.br/ccivil_03/constituicao/constituicao.htm"], ["Lei 1.079/1950", "Crimes de responsabilidade e impeachment", "https://www.planalto.gov.br/ccivil_03/leis/l1079.htm"], ["Lei 4.320/1964", "Normas gerais de direito financeiro e orçamentos", "https://www.planalto.gov.br/ccivil_03/leis/l4320compilado.htm"], ["DL 201/1967", "Crimes de responsabilidade de prefeitos e vereadores", "https://www.planalto.gov.br/ccivil_03/decreto-lei/del0201.htm"], ["Lei 8.443/1992", "Lei Orgânica do TCU", "https://www.planalto.gov.br/ccivil_03/leis/l8443.htm"], ["LC 101/2000", "Lei de Responsabilidade Fiscal", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp101.htm"], ["Lei 10.028/2000", "Crimes contra as finanças públicas", "https://www.planalto.gov.br/ccivil_03/leis/l10028.htm"], ["Res. 43/2001-SF", "Empréstimos de estados e municípios", "https://www2.camara.leg.br/legin/fed/ressen/2001/resolucao-43-21-dezembro-2001-429342-normaatualizada-pl.html"], ["Res. 1/2002-CN", "Tramitação de medidas provisórias", "https://www2.camara.leg.br/legin/fed/rescon/2002/resolucao-1-8-maio-2002-497942-normaatualizada-pl.html"], ["Res. 1/2006-CN", "Comissão de Orçamento, PPA, LDO, LOA e emendas", "https://www2.camara.leg.br/legin/fed/rescon/2006/resolucao-1-22-dezembro-2006-548706-normaatualizada-pl.html"], ["LC 141/2012", "Gastos mínimos com saúde", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp141.htm"], ["EC 86/2015", "Orçamento impositivo das emendas individuais", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc86.htm"], ["EC 95/2016", "Teto de gastos", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc95.htm"], ["EC 100/2019", "Emendas de bancada impositivas", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc100.htm"], ["EC 105/2019", "Transferências especiais, as emendas Pix", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc105.htm"], ["Lei 14.113/2020", "Fundeb", "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2020/lei/l14113.htm"], ["EC 109/2021", "PEC Emergencial e gatilhos fiscais", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc109.htm"], ["Lei 14.133/2021", "Licitações e contratos", "https://www.planalto.gov.br/ccivil_03/_ato2019-2022/2021/lei/l14133.htm"], ["EC 126/2022", "PEC da Transição", "https://www.planalto.gov.br/ccivil_03/constituicao/emendas/emc/emc126.htm"], ["LC 200/2023", "Arcabouço fiscal", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm"], ["LC 239/2026", "Novo ajuste fiscal", "https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp239.htm"]];
-document.getElementById('leis').innerHTML=leis.map(l=>`<tr><td><a href="${l[2]}" rel="noopener">${l[0]}</a></td><td>${l[1]}</td></tr>`).join('');
-const f=document.getElementById('f'),ok=document.getElementById('ok'),env=document.getElementById('env');
-f.addEventListener('submit',async e=>{e.preventDefault();env.disabled=true;env.textContent='Enviando...';
-try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
-if(!r.ok)throw 0;f.reset();ok.textContent='Mensagem enviada. Obrigado! Respondemos por e-mail.';}
-catch(_){ok.textContent='Não deu para enviar agora. Tente de novo em instantes ou deixe sua mensagem nos comentários do canal.';}
-ok.hidden=false;env.disabled=false;env.textContent='Enviar mensagem';});
-}
-</script>
-
+<p>Canal removido arbitrariamente, aguardando decisão final de recurso.</p>
 </body>
 </html>
