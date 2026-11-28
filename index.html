@@ -192,13 +192,14 @@ footer .note{color:inherit;opacity:.75}
    <p class="lead">Sugestão de tema, correção de alguma informação ou proposta de parceria. Respondemos por e-mail.</p>
    <p style="font-weight:800">Se preferir, deixe sua sugestão nos comentários do <a href="https://www.youtube.com/@MeMostraDireito">canal no YouTube</a>.</p>
   </div>
-  <form id="f">
-   <label for="nome">Nome<input id="nome" required></label>
-   <label for="mail">E-mail<input id="mail" type="email" required></label>
-   <label for="ass">Assunto<select id="ass"><option>Sugestão de tema</option><option>Correção</option><option>Parceria</option></select></label>
-   <label for="msg">Mensagem<textarea id="msg" required></textarea></label>
-   <button class="btn p" type="submit" style="cursor:pointer;justify-self:start">Enviar mensagem</button>
-   <p class="ok" id="ok" hidden>O formulário ainda está sendo ligado. Por enquanto, deixe sua mensagem nos comentários do canal.</p>
+  <form id="f" action="https://formspree.io/f/xwlojlbz" method="POST">
+   <label for="nome">Nome<input id="nome" name="nome" required></label>
+   <label for="mail">E-mail<input id="mail" name="email" type="email" required></label>
+   <label for="ass">Assunto<select id="ass" name="assunto"><option>Sugestão de tema</option><option>Correção</option><option>Parceria</option></select></label>
+   <label for="msg">Mensagem<textarea id="msg" name="mensagem" required></textarea></label>
+   <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="position:absolute;left:-9999px" aria-hidden="true">
+   <button class="btn p" type="submit" id="env" style="cursor:pointer;justify-self:start">Enviar mensagem</button>
+   <p class="ok" id="ok" role="status" hidden></p>
   </form>
  </div>
 </section>
@@ -219,7 +220,12 @@ const pls=[["Entenda o Orçamento Público","PPA, LDO e LOA: quem planeja, quem 
 document.getElementById('pls').innerHTML=pls.map(p=>`<article class="pl"><div class="st"><i></i><i></i><i></i></div><h3>${p[0]}</h3><p>${p[1]}</p><span class="c">${p[2]}</span></article>`).join('');
 const leis=[["Lei 4.320/1964","Normas gerais de direito financeiro e orçamentos"],["LC 101/2000","Lei de Responsabilidade Fiscal"],["Res. 1/2006-CN","Comissão de Orçamento, PPA, LDO, LOA e emendas"],["Res. 1/2002-CN","Tramitação de medidas provisórias"],["EC 86/2015","Orçamento impositivo das emendas individuais"],["EC 105/2019","Transferências especiais, as emendas Pix"],["LC 200/2023","Arcabouço fiscal"],["LC 239/2026","Novo ajuste fiscal"],["Lei 1.079/1950","Crimes de responsabilidade e impeachment"],["Lei 8.443/1992","Lei Orgânica do TCU"]];
 document.getElementById('leis').innerHTML=leis.map(l=>`<tr><td>${l[0]}</td><td>${l[1]}</td></tr>`).join('');
-document.getElementById('f').addEventListener('submit',e=>{e.preventDefault();document.getElementById('ok').hidden=false});
+const f=document.getElementById('f'),ok=document.getElementById('ok'),env=document.getElementById('env');
+f.addEventListener('submit',async e=>{e.preventDefault();env.disabled=true;env.textContent='Enviando...';
+try{const r=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});
+if(!r.ok)throw 0;f.reset();ok.textContent='Mensagem enviada. Obrigado! Respondemos por e-mail.';}
+catch(_){ok.textContent='Não deu para enviar agora. Tente de novo em instantes ou deixe sua mensagem nos comentários do canal.';}
+ok.hidden=false;env.disabled=false;env.textContent='Enviar mensagem';});
 }
 </script>
 
